@@ -11,8 +11,8 @@
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=c,cpp,rust,go,python,bash,lua" alt="languages">  <br>
-<sub>Assembly (x86_64 · ARM)</sub>
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,rust,go,python,bash,lua,zig" alt="languages">  <br>
+<sub>Assembly (x86_64 · ARM64 · MIPS) · Custom · Ghidra · IDA Pro · Binary Ninja · QEMU</sub>
 
 <br>
 

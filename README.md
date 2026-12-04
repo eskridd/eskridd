@@ -28,8 +28,6 @@ gpg --fingerprint eskrid@tutamail.com
 
 ---
 
-<img src="https://img.shields.io/badge/DISCLAIMER-I%20do%20not%20distribute%20malware%2C%20exploits%2C%20RATs%2C%20or%20anything%20in%20between.-dc2626?style=for-the-badge" alt="Disclaimer" />
-
 ### Selected Works & Development
 
 | Year | Project | Summary |

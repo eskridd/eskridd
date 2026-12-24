@@ -7,6 +7,7 @@
 
 <img src="https://skillicons.dev/icons?i=c,cpp,rust,go,python,bash,lua" alt="languages">  <br>
 <sub>Assembly (x86_64 · ARM)</sub>
+<img src="https://u8views.com/api/v1/github/profiles/269734993/views/day-week-month-total-count.svg" alt="Profile views" />
 
 <br>
 

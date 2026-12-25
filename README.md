@@ -1,6 +1,5 @@
 <div align="center">
 
-**Researcher · Writer · Explorer**  
 <sub>Offensive Security · Reverse Engineering · Exploit Development · Low-Level Systems</sub>
 
 <br>
@@ -13,6 +12,8 @@
 <br>
 
 **Mail:** [eskrid@tutamail.com](mailto:eskrid@tutamail.com) · **PGP:** `A9BB C16F 8308 4A3D A71A 8331 7F23 10DB E606 EBBD`  
+**Discord:** `@ciuqe`
+
 <sub>Fetch and verify the public key via WKD or a public keyserver before sending sensitive material.</sub>
 
 </div><br>
@@ -21,6 +22,22 @@
 gpg --auto-key-locate clear,wkd,nodefault --locate-keys eskrid@tutamail.com
 gpg --fingerprint eskrid@tutamail.com
 ```
+
+---
+
+### Who I Am
+
+I break things, then I tell you how.
+
+I pentest sites - sometimes because you asked, sometimes because I walked past them and the door was open. If I find something on yours, I will mail you the thing you missed. If I don't, you'll hear nothing at all.
+
+I run the usual circuit: gov sites that leak, crypto protocols that leak harder, CVEs with a PoC attached, CTFs that thought they were hard, accounts that left a door unlocked, and any stealer or grabber whose webhook is dumb enough to be sitting in a pastebin. Those last ones I take personally - the webhook gets trashed, the data gets poisoned with garbage, and their Telegram channel gets a very special delivery.
+
+**Reach me:**
+- Discord: **`@ciuqe`** - fastest route.
+- Mail + PGP above - for anything that needs to survive a subpoena.
+
+No proof-of-concepts on request. No "responsible disclosure" theatre. If you want the report, you get the report. If you want the exploit, you already know who to ask.
 
 ---
 
